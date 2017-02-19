@@ -1,0 +1,5 @@
+Welcome to the ccdev-vision wiki!
+
+* This is a POC vision webapp for recognition of fashion images. 
+
+* We are working on adding various features in order to eliminate dependencies such as the Google API and Amazon API by adding techniques such as a [Bag-of-Words Classifier](http://kushalvyas.github.io/BOV.html) as well as investigating the applications of CNNs for fashion image classification with ideas similar to [[1]](http://cs231n.stanford.edu/reports/BLAO_KJAG_CS231N_FinalPaperFashionClassification.pdf), [[2]](https://cseweb.ucsd.edu/~jmcauley/pdfs/iccv15.pdf), ideally hoping to achieve something that resembles the capabilities of [Robo Bill Cunningham](https://medium.com/machine-intelligence-report/robo-bill-cunningham-shazam-for-fashion-with-deep-neural-networks-7126ea39197b#.rkbs6pr6o) although their [reviews seem dismal](https://itunes.apple.com/us/app/thread-genius/id1018638088?ls=1&mt=8)
